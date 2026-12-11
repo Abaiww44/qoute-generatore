@@ -1,0 +1,12 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #070304 url(bg.png) center / cover; font: 24px 'JetBrains Mono', monospace; color: white; }
+main { box-sizing: border-box; width: min(572px, 100% - 20px); padding: 90px 33px 20px; border-radius: 30px; background: rgb(7 3 4 / .85); box-shadow: 0 4px 4px #0004; }
+p { margin: 0 36px; min-height: 144px; }
+footer { display: flex; justify-content: space-between; align-items: center; border-top: 2px solid #828ea680; padding-top: 18px; font: italic 16px 'JetBrains Mono', monospace; color: #828ea6; }
+img { cursor: pointer; vertical-align: middle; }
+@media (max-width: 600px) {
+  body { font-size: 20px; }
+  main { padding: 55px 22px 14px; }
+  p { margin: 0 25px; min-height: 108px; }
+  footer { font-size: 14px; }
+  img { zoom: .7; }
+}
